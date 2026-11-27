@@ -3,7 +3,50 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="{{asset('css/app.css')}}">
+        <style>
+            body
+            {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            table
+            {
+                border-collapse: collapse;
+                width: 100%;
+            }
+            th, td
+            {
+                border: 1px solid black;
+                padding: 8px 8px;
+            }
+            button
+            {
+                border: 1px solid black;
+                border-radius: 4px;
+            }
+            button:hover
+            {
+                background-color: gray;
+            }
+            button:active
+            {
+                background-color: black;
+                color: white;
+            }
+            .red-button
+            {
+                background-color: red;
+                color: white;
+            }
+            .red-button:hover
+            {
+                background-color: darkred;
+            }
+            .red-button:active
+            {
+                background-color: black;
+                color: white;
+            }
+        </style>
         <title>Daily Time Record</title>
     </head>
     <body>
