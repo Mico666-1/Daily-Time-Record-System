@@ -97,15 +97,13 @@
                     </div>
                     <div>
                         <div style="display: flex; gap: 4px; justify-content: center">
-                            <button style="padding: 8px; width: 40%" type="submit" form="timeIn">Time in</button>
+                            <button style="padding: 8px; width: 80%" type="submit" form="punch">Punch</button>
                             <button style="padding: 8px; width: 20%" class="red-button" type="submit" form="logOut">Log out</button>
-                            <button style="padding: 8px; width: 40%" type="submit" form="timeOut">Time out</button>
                         </div>
                     </div>
                 </div>
-                <form action="/time-in" method="POST" id="timeIn" style="display: none">@csrf</form>
+                <form action="/punch" method="POST" id="punch" style="display: none">@csrf</form>
                 <form action="/log-out" method="POST" id="logOut" style="display: none">@csrf</form>
-                <form action="/time-out" method="POST" id="timeOut" style="display: none">@csrf</form>
             @else
                 <div style="text-align: center">
                     <img src="{{asset('images/oggy.jpg')}}" style="width: 480px; height: 480px;">
