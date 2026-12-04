@@ -143,6 +143,7 @@
                         <span>Michael Angelo M. De Vergara</span>
                         <span>Thotie S. Samson</span>
                         <span>Mark John C. Sta. Ines</span>
+                        <span>Joshua O. Tambor</span>
                     </div><br>
                     <button onclick="hideForm()" style="display: block; margin: 0 auto">Close</button>
                 </div>
